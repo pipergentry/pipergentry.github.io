@@ -1,0 +1,267 @@
+/* =============================================
+   PIPER ROSE GENTRY — Custom CSS 2
+   Scratch Page: Milan, Italy
+   ============================================= */
+
+:root {
+  --milan-red: #c0392b;
+  --milan-gold: #c9a84c;
+  --milan-cream: #faf6ee;
+  --milan-dark: #1c1710;
+  --milan-stone: #8b7355;
+  --milan-mid: #3e3020;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Raleway', sans-serif;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--milan-cream);
+  color: var(--milan-dark);
+}
+
+/* ===== NAVIGATION ===== */
+#scratch-nav {
+  background: var(--milan-dark);
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+#scratch-nav .nav-logo {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--milan-gold);
+  text-decoration: none;
+}
+
+#scratch-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+}
+
+#scratch-nav ul a {
+  color: rgba(250,246,238,0.75);
+  text-decoration: none;
+  font-size: 0.8rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+#scratch-nav ul a:hover { color: var(--milan-gold); }
+
+/* ===== HERO ===== */
+#hero-milan {
+  background: linear-gradient(to bottom, rgba(28,23,16,0.7), rgba(28,23,16,0.85)),
+              url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Milan_Cathedral_from_Piazza_del_Duomo.jpg/1280px-Milan_Cathedral_from_Piazza_del_Duomo.jpg')
+              center/cover no-repeat;
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 4rem 2rem;
+}
+
+.hero-content h1 {
+  font-family: var(--font-serif);
+  font-size: clamp(3rem, 9vw, 7rem);
+  color: var(--milan-cream);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+}
+
+.hero-content h1 span {
+  color: var(--milan-gold);
+  font-style: italic;
+}
+
+.hero-subtitle {
+  font-size: 1rem;
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  color: rgba(250,246,238,0.65);
+  margin-top: 1.25rem;
+}
+
+.hero-scroll {
+  display: inline-block;
+  margin-top: 2.5rem;
+  color: var(--milan-gold);
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: 1px solid var(--milan-gold);
+  padding: 0.7rem 1.8rem;
+  transition: all 0.25s;
+}
+.hero-scroll:hover {
+  background: var(--milan-gold);
+  color: var(--milan-dark);
+}
+
+/* ===== DIVS / SECTIONS ===== */
+.section-wrapper {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 5rem 2rem;
+}
+
+.section-label {
+  font-size: 0.72rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--milan-red);
+  margin-bottom: 1rem;
+}
+
+.section-heading {
+  font-family: var(--font-serif);
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  color: var(--milan-dark);
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+}
+
+/* ===== INTRO TEXT DIV ===== */
+#intro-div {
+  background: var(--milan-cream);
+  border-left: 4px solid var(--milan-gold);
+  padding: 3rem 3rem 3rem 3rem;
+}
+
+#intro-div p {
+  font-size: 1.05rem;
+  line-height: 1.85;
+  color: #4a3f30;
+  max-width: 680px;
+}
+
+/* ===== DUOMO IMAGE ===== */
+.milan-img {
+  width: 100%;
+  border-radius: 2px;
+  display: block;
+  box-shadow: 0 15px 50px rgba(28,23,16,0.2);
+}
+
+/* ===== LISTS SECTION ===== */
+#lists-div {
+  background: var(--milan-dark);
+  color: var(--milan-cream);
+  padding: 5rem 2rem;
+}
+
+#lists-div .section-heading { color: var(--milan-cream); }
+#lists-div .section-label { color: var(--milan-gold); }
+
+.nested-list-outer {
+  font-size: 1rem;
+  line-height: 2;
+  counter-reset: outer;
+}
+
+.nested-list-outer > li {
+  list-style: none;
+  counter-increment: outer;
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  color: var(--milan-gold);
+  margin-bottom: 0.75rem;
+}
+
+.nested-list-outer > li::before {
+  content: counter(outer) ". ";
+  font-weight: 700;
+}
+
+.nested-list-inner {
+  list-style: disc;
+  padding-left: 2rem;
+  margin-top: 0.25rem;
+}
+
+.nested-list-inner li {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: rgba(250,246,238,0.75);
+  font-weight: 300;
+}
+
+/* ===== YOUTUBE DIV ===== */
+#video-div {
+  background: #f0ebe0;
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  overflow: hidden;
+  max-width: 860px;
+  margin: 2rem auto 0;
+  box-shadow: 0 20px 60px rgba(28,23,16,0.15);
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  border: none;
+}
+
+/* ===== TABLEAU DIV ===== */
+#tableau-div {
+  padding: 5rem 2rem;
+  background: var(--milan-cream);
+  text-align: center;
+}
+
+.tableau-container {
+  max-width: 1000px;
+  margin: 2rem auto 0;
+  box-shadow: 0 10px 40px rgba(28,23,16,0.1);
+}
+
+/* ===== LINKS ===== */
+.links-div {
+  background: var(--milan-mid);
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.links-div a {
+  display: inline-block;
+  margin: 0.5rem 1rem;
+  color: var(--milan-gold);
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+.links-div a:hover { border-color: var(--milan-gold); }
+
+/* ===== FOOTER ===== */
+#scratch-footer {
+  background: var(--milan-dark);
+  color: rgba(250,246,238,0.45);
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.1em;
+}
